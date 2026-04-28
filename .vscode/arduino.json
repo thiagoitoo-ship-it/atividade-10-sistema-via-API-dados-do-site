@@ -1,0 +1,5 @@
+{
+    "board": "esp32:esp32:esp32dev",
+    "sketch": "atividade-10-sistema-via-API-dados-do-site.ino",
+    "output": "build"
+}

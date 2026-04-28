@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = 'build/arduino.esp32.esp32.esp32dev/atividade-10-sistema-via-API-dados-do-site.ino.'
+elf = 'build/arduino.esp32.esp32.esp32dev/atividade-10-sistema-via-API-dados-do-site.ino.elf'

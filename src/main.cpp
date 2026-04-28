@@ -98,7 +98,7 @@ void getLocalization() {
 }
 
 void getTemperature() {
-  DynamicJsonDocument doc(2048);
+  DynamicJsonDocument doc(4096);
   deserializeJson(doc, answer);
 
   lcd.clear();
